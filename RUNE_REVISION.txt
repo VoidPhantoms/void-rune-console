@@ -1,0 +1,5 @@
+Repository: https://github.com/anomalyco/rune
+Branch: dev
+Pinned commit: d321d0d078a16133d0aede1128fe14fda8aa941e
+Commit timestamp: 2026-12-01T03:28:58Z
+Message: feat(web): honor WindowOptions::transparent on WebGPU, WebGL2, and CPU 2D canvases (#3026)

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=VOID Command Center
+Comment=Native school administration workspace
+Exec=void-rune-console
+Icon=void-command-center
+Terminal=false
+Categories=Office;Utility;
+StartupNotify=true
